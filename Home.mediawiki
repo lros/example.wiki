@@ -1,0 +1,11 @@
+This is some personal stuff.
+
+Symlinks required in Example:
+* build.mk -> rda/build.mk
+* build/config_release.mk -> rda/build/config_release.mk
+* build/config_debug.mk -> rda/build/config_debug.mk
+* build/main.mk -> rda/build/main.mk
+
+Boost prebuild tarball is on Orion.
+
+Need to set up cache rule for toolchain.
