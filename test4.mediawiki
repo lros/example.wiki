@@ -1,0 +1,16 @@
+Platform at work:
+* VirtualBox 4.3.14r95030
+** Memory: 2 GB
+** Processors: 2
+** CPU Type: 64-bit Intel
+** Ubuntu 14.04.1
+** Boost 1.54
+* Host
+** Memory: 8 Gb
+** Processors: 8
+** CPU Type: i7 2.4 GHz
+** Windows 8.1
+Results: ~3000 spurious interrupts per second
+
+
+
