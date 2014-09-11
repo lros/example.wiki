@@ -12,6 +12,7 @@ Platform at work:
 ** Windows 8.1
 Results: ~3000 spurious interrupts per second
 
+Platform at home:
 * VirtualBox 4.3.4r91027
 ** Memory: 1 GB
 ** CPU Type: 64-bit Intel
