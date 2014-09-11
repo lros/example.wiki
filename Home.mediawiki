@@ -1,14 +1,21 @@
-This is some personal stuff.
+This is some personal stuff that uses RDA Build.
 
 Symlinks required in Example:
 * build.mk -> rda/build.mk
 * build/config_release.mk -> rda/build/config_release.mk
 * build/config_debug.mk -> rda/build/config_debug.mk
 * build/main.mk -> rda/build/main.mk
-
+* ??? -> Boost prebuild for imx27
 Boost prebuild tarball is on Orion.
 
 Need to set up cache rule for toolchain.
 
 Specific notes:
-* [[test4]]
+* test1 checks the ability to compile for different targets
+* test2 sets up a serial port (different targets)
+* test3 packetizes; sends a packet; receives something and prints it
+* [[test4]] tests Boost threading
+* test5 develops the communication API
+* test6 same test as test4, but using pthreads
+* test7 Boostly wrapper around pthreads
+
