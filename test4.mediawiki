@@ -16,7 +16,7 @@ Platform at home:
 * VirtualBox 4.3.4r91027
 ** Memory: 1 GB
 ** CPU Type: 64-bit Intel
-** Ubuntu 12.04.5
+** Ubuntu 12.04.5, Linux 3.2.0
 ** Boost 1.46
 * Host
 ** Memory 4 GB
