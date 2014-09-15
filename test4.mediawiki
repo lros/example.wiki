@@ -20,5 +20,7 @@ I've run the test in various flavors.
 |-
 | Embedded || Original (test4post) || ~4500 ||
 |-
-| All || pthreads (test???) || 1 ||
+| All || pthreads (test6) || 1 || This is the expected behavior.
+|-
+| Thorin || chrono || 1 || Use boost::chrono, wait_until() and sleep_for()
 |}
