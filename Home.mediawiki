@@ -15,7 +15,11 @@ Specific notes:
 * test2 sets up a serial port (different targets)
 * test3 packetizes; sends a packet; receives something and prints it
 * [[test4]] tests Boost threading
+** test4post is what I posted to Boost-users
+** test4baseline is what I use as a baseline, adds a check on the time to test4post
+** test4chrono uses boost::chrono instead of posix_time
 * test5 develops the communication API
 * test6 same test as test4, but using pthreads
 * test7 Boostly wrapper around pthreads
+* test8 adds the OD layer to the communication API of test5
 
