@@ -27,4 +27,6 @@ I've run the test in various flavors.
 | Embedded || Original (test4post) || ~3000 ||
 |-
 | Thorin || chrono || 1 || Use boost::chrono, wait_until() and sleep_for()
+|-
+| Embedded || chrono || 1 ||
 |}
