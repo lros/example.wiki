@@ -1,4 +1,10 @@
-This is some personal stuff that uses RDA Build.
+I ran afoul of a particularly brain-damaged implementation at work.
+On my own time I wrote a replacement for it here.
+I also used it as a test for RDA Build.
+
+Sometime later I replaced the code at work with this,
+and replaced part of the build system with a derivative of RDA Build.
+Below are notes to myself.
 
 Symlinks required in Example:
 * build.mk -> rda/build.mk
